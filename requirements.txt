@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-openai
+beautifulsoup4
+chromadb
+python-dotenv
+langchain-google-genai
+tavily-python
+pydantic
+fastapi
+uvicorn
